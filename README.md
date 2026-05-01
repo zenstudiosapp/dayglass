@@ -49,7 +49,7 @@ Apple App Store (coming soon)
 
 
 📬 Contact
-Made with 🦋 by ZenStudios
+Made by ZenStudios
 Email: zenstudios.app@gmail.com
 
 This repository provides the Android APK for sideloading. DayGlass is free to download.
